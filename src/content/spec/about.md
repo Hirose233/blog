@@ -1,9 +1,14 @@
 # About
-This is the demo site for [Fuwari](https://github.com/saicaca/fuwari).
+::github{repo="Hirose233/blog"}
 
-::github{repo="saicaca/fuwari"}
+# About Me
+My name is Hirose, and I’m majoring in computer science.
 
-> ### Sources of images used in this site
-> - [Unsplash](https://unsplash.com/)
-> - [星と少女](https://www.pixiv.net/artworks/108916539) by [Stella](https://www.pixiv.net/users/93273965)
-> - [Rabbit - v1.4 Showcase](https://civitai.com/posts/586908) by [Rabbit_YourMajesty](https://civitai.com/user/Rabbit_YourMajesty)
+I’m currently studying in Dublin.
+
+My hobbies include cats, music, and video games.
+
+I’m glad you stopped by my blog.
+
+# Why Blog
+I used to have a small personal blog, but there were many aspects I wasn’t satisfied with. Since this marks the start of my college journey, I’ve decided to create a new personal blog to document and share my technical knowledge and project experiences.
